@@ -97,11 +97,6 @@ We believe **dignity in death is a human right**, not a privilege.
 
 ---
 
-## 🔍 SEO Keywords
-
-Funeral services in Kolkata, cremation services Kolkata, burial services Kolkata, last rites services near me, hearse van service Kolkata, freezer box on rent Kolkata, dead body transportation Kolkata, funeral service near Shyambazar, NGO cremation services Kolkata
-
----
 
 ## 📜 License & Usage
 
